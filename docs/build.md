@@ -5,7 +5,7 @@ This page is also available in [Japanese](https://github.com/BoostIO/Boostnote/b
 ## Environments
 
 - npm: 6.x
-- node: 14.x (see `.nvmrc` / the Volta pin in `package.json`)
+- node: `^22.20 || ^24.12 || >=26` (see `.nvmrc` / the Volta pin in `package.json`)
 
 ## Development
 

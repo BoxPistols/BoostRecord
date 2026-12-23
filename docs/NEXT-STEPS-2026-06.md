@@ -20,7 +20,6 @@
 ## B. 読み上げ TTS（新規）
 - [x] **VOICEVOX（ローカル）**: main プロセス → `/audio_query` → `/synthesis` → WAV → IPC → renderer Audio。v0.16.12 実装。v0.16.14 で Preferences（port/speakerId）追加。
 - [ ] **Grok voice（xAI）**: `api.x.ai`。main プロセスから直 fetch/SDK（プロキシ不要）。
-- peer `machining-fundamentals`（`/Users/ai/dev/Asagiri/Metal/machining-fundamentals`）に両方の知見あり（claude-peers で相談可）。
 
 ## C. 配信 / リリース
 
